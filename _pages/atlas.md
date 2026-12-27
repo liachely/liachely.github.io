@@ -7,12 +7,10 @@ nav: true
 nav_order: 1
 ---
 
-**Atlas of Care** is an ongoing digital ethnography about the people, places, routines, and informal systems that hold community-animal care together.
+**Atlas of Care** began as a fieldwork project about the people, places, routines, and informal systems that hold community-animal care together.
 
 ## NineLives: Acropolis Walk
 
 One evening around the Acropolis with Eleni, following the route through which waiting, recognition, food, and repetition become responsibility.
 
 [Enter the Acropolis walk →](/atlas/nine-lives-acropolis-walk/)
-
-The archive will also hold **The Doll House** and **Passages** as those chapters are completed.
