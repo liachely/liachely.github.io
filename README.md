@@ -1,6 +1,6 @@
 # Lia's Archive
 
-Source for [liachely.github.io](https://liachely.github.io), Lia Che's personal archive and portfolio. The public site uses the al-folio Jekyll theme; the private `liachely.github.io0` repository remains the untouched template source.
+Source for [liachely.github.io](https://liachely.github.io), Lia Che's personal archive and portfolio. The public site uses the al-folio Jekyll theme. Its Git history is the canonical record; the earlier private template repository was retired after confirming that the live site contained the work worth preserving.
 
 Main sections: Atlas of Care, Projects, Photography, and About. Earlier placeholder README contents are preserved in `docs/legacy-production-readmes.md`.
 
